@@ -1,5 +1,16 @@
 # Malicious Email Detector
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1D4ED8,70:7C3AED,100:DB2777&height=190&section=header&text=Malicious+Email+Detector&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Malicious Email Detector banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditya25bcy10173-a11y/Email-spam-detector"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/Email-spam-detector?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/aditya25bcy10173-a11y/Email-spam-detector/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/Email-spam-detector?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/aditya25bcy10173-a11y/Email-spam-detector/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/Email-spam-detector?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+</p>
+
+
 An NLP classification project that labels email text as **safe (ham)** or **malicious (spam/phishing)**. The saved inference pipeline combines text cleaning, TF-IDF feature extraction, and a Keras Artificial Neural Network (MLP).
 
 <p align="center">
